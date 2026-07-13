@@ -1,0 +1,12 @@
+# Kalshi underdog monitor - runtime dependencies.
+#
+# pykalshi pulls in httpx, cryptography, and pydantic transitively, but the
+# async WebSocket feed (AsyncFeed) requires the `websockets` package to be
+# installed explicitly, and `from_env()` uses python-dotenv.
+
+pykalshi>=1.0.6,<2.0
+websockets>=12.0
+python-dotenv>=1.0.1
+
+# LLM "brain" for the trader.py system (OpenAI).
+openai>=1.40,<2.0
